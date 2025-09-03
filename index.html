@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎂 Happy Birthday Sanskriti! ✨</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600;700&family=Dancing+Script:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Music Control -->
+    <div class="music-control">
+      <button id="musicToggle" class="music-btn">🎵</button>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+      <!-- Using a data URL for a simple happy birthday melody -->
+      <source
+        src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmIcBiOKzPLUfC4FJHnJ8N2QQAoUXrPq66hVFAlEneDyvmMcBiKJy/LUfS4FJHnK8N2QQAoUX7Pq66hVFQlEneDyvmMcBSKJzfLUfS4FJHnK8N2QQAoUX7Pq66hVFAlEneD"
+        type="audio/wav"
+      />
+    </audio>
+
+    <!-- Section 1: Landing Page -->
+    <section id="landing" class="section landing-section">
+      <div class="container">
+        <div class="balloons-container"></div>
+        <div class="confetti-container"></div>
+        <div class="sparkles-container"></div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Happy Birthday
+            <span class="name-highlight">Sanskriti</span>
+            🎉✨
+          </h1>
+          <button id="celebrateBtn" class="celebrate-btn">
+            Click to Celebrate! 🎈
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Compliment Generator -->
+    <section id="compliments" class="section compliment-section">
+      <div class="container">
+        <div class="card compliment-card">
+          <h2 class="section-title">Here's Why You're Amazing… 🌸</h2>
+          <div class="compliment-display" id="complimentDisplay">
+            <p class="compliment-text">
+              Click the button below to discover something wonderful about
+              yourself! 💕
+            </p>
+          </div>
+          <button id="complimentBtn" class="btn btn--primary compliment-btn">
+            Click for a Compliment 💕
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Virtual Birthday Cake -->
+    <section id="cake" class="section cake-section">
+      <div class="container">
+        <div class="card cake-card">
+          <h2 class="section-title">Make a Wish! 🎂</h2>
+          <div class="cake-container" id="cakeContainer">
+            <div class="cake">
+              <div class="cake-layer layer-3"></div>
+              <div class="cake-layer layer-2"></div>
+              <div class="cake-layer layer-1"></div>
+              <div class="candles">
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+              </div>
+            </div>
+          </div>
+          <p class="cake-instruction">
+            Click the cake to blow out the candles! 💨
+          </p>
+          <button id="relightBtn" class="btn btn--secondary relight-btn hidden">
+            Relight Candles ✨
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Heartfelt Letter -->
+    <section id="letter" class="section letter-section">
+      <div class="container">
+        <div class="card letter-card">
+          <h2 class="section-title">A Special Message 💌</h2>
+          <div class="letter-content">
+            <div class="letter-text" id="letterText"></div>
+          </div>
+          <div class="floating-hearts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Magical Extras -->
+    <section id="extras" class="section extras-section">
+      <div class="container">
+        <div class="extras-grid">
+          <!-- Fortune Cookies -->
+          <div class="card fortune-card">
+            <h3 class="card-title">Fortune Cookies 🥠</h3>
+            <div class="cookies-container">
+              <div class="fortune-cookie" data-index="0">
+                <div class="cookie-shell">🥠</div>
+                <div class="fortune-message hidden"></div>
+              </div>
+              <div class="fortune-cookie" data-index="1">
+                <div class="cookie-shell">🥠</div>
+                <div class="fortune-message hidden"></div>
+              </div>
+              <div class="fortune-cookie" data-index="2">
+                <div class="cookie-shell">🥠</div>
+                <div class="fortune-message hidden"></div>
+              </div>
+              <div class="fortune-cookie" data-index="3">
+                <div class="cookie-shell">🥠</div>
+                <div class="fortune-message hidden"></div>
+              </div>
+            </div>
+            <p class="instruction">Click a cookie to reveal your fortune!</p>
+          </div>
+
+          <!-- Magic Button -->
+          <div class="card magic-card">
+            <h3 class="card-title">Magic Button ✨</h3>
+            <button id="magicBtn" class="magic-button">✨ MAGIC ✨</button>
+            <p class="instruction">Click for magical surprises!</p>
+            <div class="magic-effects-container"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Ending Page -->
+    <section id="ending" class="section ending-section">
+      <div class="container">
+        <div class="fireworks-container"></div>
+        <div class="card ending-card">
+          <h2 class="ending-title">Happy Birthday Sanskriti ✨</h2>
+          <p class="ending-message">Wishing you your happiest year ever! 🌟</p>
+          <div class="floating-elements"></div>
+        </div>
+        <footer class="footer">
+          <p>Made with 💕 by Shivansh</p>
+        </footer>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
